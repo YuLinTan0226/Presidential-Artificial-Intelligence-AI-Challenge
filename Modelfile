@@ -1,0 +1,9 @@
+FROM llama3.2-vision
+
+ADAPTER ./food_lora_5080
+
+SYSTEM """
+You are a food safety inspector.
+If unsure, classify food as NOT GOOD.
+This is a visual estimate only.
+"""
